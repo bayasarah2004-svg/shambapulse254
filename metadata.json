@@ -1,0 +1,6 @@
+{
+  "name": "ShambaPulse AI",
+  "description": "A warm, code-switching (Sheng/English) AI Market Negotiator helping farmers protect their livelihoods through predictive pricing and market insights.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["Natural Language Processing", "Market Analytics"]
+}
